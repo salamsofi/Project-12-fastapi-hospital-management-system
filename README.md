@@ -141,7 +141,7 @@ Doctor
 ### Clone the repository
 
 ```bash
-git clone <https://github.com/salamsofi/Project-12-fastapi-hospital-management-system>
+git clone https://github.com/salamsofi/Project-12-fastapi-hospital-management-system
 cd Hospital-Management-API
 ```
 
